@@ -1,5 +1,5 @@
 # PhonePe-Transaction-Analysis
-PhonePe Transaction Analysis Dashboard
+
 Project Overview
 
 This project presents an end-to-end Power BI dashboard built to analyze PhonePe transaction data. It focuses on understanding transaction trends, service performance, and failure patterns across multiple financial services.
@@ -61,6 +61,10 @@ Power BI for dashboard development
 DAX for measures and KPI calculations
 Power Query for data cleaning and transformation
 Data modeling using fact and dimension tables
+
+## Dashboard File Access  
+Due to GitHub file size limitations, the Power BI (.pbix) file is available here:  
+https://drive.google.com/drive/folders/1WdGjuCmdoDl_Zn4LPImHt_eS3vNH_4Fn?usp=sharing
 
 How to Use
 Download the PBIX file from this repository
